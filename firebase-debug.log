@@ -1,0 +1,25 @@
+[debug] [2026-02-14T06:39:26.824Z] ----------------------------------------------------------------------
+[debug] [2026-02-14T06:39:26.837Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\HP\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init hosting
+[debug] [2026-02-14T06:39:26.839Z] CLI Version:   15.6.0
+[debug] [2026-02-14T06:39:26.839Z] Platform:      win32
+[debug] [2026-02-14T06:39:26.839Z] Node Version:  v24.11.0
+[debug] [2026-02-14T06:39:26.840Z] Time:          Fri Feb 13 2026 22:39:26 GMT-0800 (Pacific Standard Time)
+[debug] [2026-02-14T06:39:26.840Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\HP\Desktop\task2 orphion
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
